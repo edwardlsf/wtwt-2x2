@@ -265,7 +265,7 @@ finalize: record end = date +%s, compute elapsed, work_time ≈ elapsed - sleep_
 
 Default preset `2x2`: `fanout=2`, `waves=2` (`max_subagents=8`, `max_minutes=20` unless user overrides or sets a time-spend cap). Designed to look like ordinary careful brainstorming, not a swarm.
 
-### `2x2` Plan (同一 prompt 同时做两份 × 两轮 = 4 份独立解)
+### `2x2` Plan (same prompt, 2 in parallel x 2 rounds = 4 independent solutions)
 
 Use ONE shared **Base Solver Prompt** (same role, same instructions, NO assigned angle differences) for all 4 solver calls:
 

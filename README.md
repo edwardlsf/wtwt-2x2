@@ -35,7 +35,8 @@ External project files are modified **only once** (the final merged version).
 
 ## Files
 
-- `SKILL.md` — skill definition, parameters, execution phases, time-spend module, estimation method, report template.
+- `SKILL.md` — all-English skill definition (the file actually loaded by hosts), parameters, execution phases, time-spend module, estimation method, spend report template.
+- `SKILL_ZH.md` — full Chinese reference translation of `SKILL.md` for human reading (not auto-loaded).
 - `references/protocols.md` — solver/reviewer/debate/verification prompt templates, scoring rubric, angle library, sequential relay and matrix protocols.
 
 ## Usage
